@@ -1,0 +1,56 @@
+{
+  "name": "valtik-source-map-sentinel",
+  "version": "0.1.0",
+  "description": "Detect exposed source maps on production websites, reconstruct original sources, and grep for leaked secrets, internal routes, unreleased feature flags, and design-intent comments. Built after the March 2026 Claude Code source-map leak.",
+  "type": "module",
+  "bin": {
+    "source-map-sentinel": "src/cli.js",
+    "valtik-source-map-sentinel": "src/cli.js"
+  },
+  "main": "src/cli.js",
+  "exports": {
+    ".": "./src/cli.js",
+    "./patterns": "./src/patterns.js",
+    "./scan": "./src/scan.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "security",
+    "source-map",
+    "bug-bounty",
+    "pentest",
+    "recon",
+    "osint",
+    "webpack",
+    "secrets",
+    "leak-detection",
+    "valtik"
+  ],
+  "author": "Valtik Studios LLC",
+  "license": "MIT",
+  "homepage": "https://valtikstudios.com/blog/claude-code-source-leak-march-2026",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TreRB/source-map-sentinel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TreRB/source-map-sentinel/issues"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "node-html-parser": "^6.1.13",
+    "source-map": "^0.7.4"
+  }
+}
